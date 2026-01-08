@@ -3,6 +3,7 @@ package net.lukajk.kaupenjoetutorial;
 import net.fabricmc.api.ModInitializer;
 
 import net.lukajk.kaupenjoetutorial.block.ModBlocks;
+import net.lukajk.kaupenjoetutorial.item.ModItemGroups;
 import net.lukajk.kaupenjoetutorial.item.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -22,6 +23,8 @@ public class KaupenjoetutorialMod implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+
+		ModItemGroups.registerItemGroups();
 
 		ModItems.registerModItems();
 		ModBlocks.registerModBlocks();
