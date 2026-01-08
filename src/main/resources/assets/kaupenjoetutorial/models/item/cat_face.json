@@ -1,6 +1,3 @@
 {
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "kaupenjoetutorial:item/my_new_item"
-  }
+  "parent": "kaupenjoetutorial:item/spectre_staff"
 }
