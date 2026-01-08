@@ -1,5 +1,8 @@
 {
   "item.kaupenjoetutorial.pink_garnet": "Pink Garnet",
   "item.kaupenjoetutorial.raw_pink_garnet": "Raw Pink Garnet",
-  "item.kaupenjoetutorial.cat_face": "Cat Face"
+  "item.kaupenjoetutorial.cat_face": "Cat Face",
+
+  "block.kaupenjoetutorial.pink_garnet_block": "Block of Pink Garnet",
+  "block.kaupenjoetutorial.raw_pink_garnet_block": "Block of Raw Pink Garnet"
 }
