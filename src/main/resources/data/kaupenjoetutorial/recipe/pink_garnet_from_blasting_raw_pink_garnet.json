@@ -5,9 +5,9 @@
   "experience": 0.2,
   "group": "pink_garnet",
   "ingredient": {
-    "item": "tutorialmod:raw_pink_garnet"
+    "item": "kaupenjoetutorial:raw_pink_garnet"
   },
   "result": {
-    "id": "tutorialmod:pink_garnet"
+    "id": "kaupenjoetutorial:pink_garnet"
   }
 }
